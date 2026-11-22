@@ -14,7 +14,7 @@ public class length {
 
         for(int i=0; i<number.length; i++){
             if(number[i] == x){
-                System.out.println("x found at index :  " + i);
+                System.out.println("x found at index :   " + i);
             }
         }
     }
