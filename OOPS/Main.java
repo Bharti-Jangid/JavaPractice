@@ -21,9 +21,12 @@ class Student{
         System.out.println(this.name);
         System.out.println(this.age);
     }
-    Student(String name , int age){
-        this.name = name;
-        this.age = age;
+    Student(Student s2){
+        this.name = s2.name;
+        this.age = s2.age;
+    }
+    Student(){
+        
     }
 }
 
@@ -41,9 +44,11 @@ public class Main {
         // pen1.printColor();
         // pen2.printColor();
 
-        Student s1 = new Student("Aman" , 24);
-        // s1.name = "Bharti";
-        // s1.age = 21;
+        Student s1 = new Student();
+         s1.name = "Bharti";
+         s1.age = 21;
+
+         Student s2 = new Student(s1);
 
         s1.printInfo();
     }
